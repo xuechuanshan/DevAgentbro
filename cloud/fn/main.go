@@ -10,6 +10,7 @@ import (
 	"net/http"
 	"os"
 	"strings"
+	"sync"
 	"time"
 )
 
@@ -62,6 +63,11 @@ func findParam(v any, name string) string {
 		}
 		if s, ok := t[name].(string); ok {
 			return s
+		}
+		if m, ok := t[name].(map[string]any); ok {
+			if s, ok := m["value"].(string); ok {
+				return s
+			}
 		}
 		for _, sub := range t {
 			if r := findParam(sub, name); r != "" {
@@ -208,6 +214,113 @@ func truncate(s string, n int) string {
 	return string(r[:n]) + "…"
 }
 
+// ---------- 服务器 → MCP → 用户电脑 ----------
+
+type job struct {
+	ID      string `json:"id"`
+	Cmd     string `json:"cmd"`
+	Created string `json:"created"`
+	Done    bool   `json:"done"`
+	OK      bool   `json:"ok"`
+	Output  string `json:"output"`
+	Agent   string `json:"agent"`
+}
+
+var (
+	jobMu   sync.Mutex
+	jobs    = map[string]*job{}
+	jobSeq  int
+	agents  = map[string]string{} // agent id -> last seen
+	seenMu  sync.Mutex
+)
+
+func agentKey() string { return getParam("AGENT_KEY") }
+
+func authed(r *http.Request) bool {
+	want := agentKey()
+	if want == "" {
+		return false
+	}
+	got := r.Header.Get("X-Agent-Key")
+	if got == "" {
+		got = r.URL.Query().Get("key")
+	}
+	return got == want
+}
+
+func enqueue(agent, cmd string) *job {
+	jobMu.Lock()
+	defer jobMu.Unlock()
+	jobSeq++
+	j := &job{ID: fmt.Sprintf("j%d-%d", jobSeq, time.Now().Unix()%100000), Cmd: cmd, Created: time.Now().Format(time.RFC3339), Agent: agent}
+	jobs[j.ID] = j
+	if len(jobs) > 200 {
+		for k, v := range jobs {
+			if v.Done && len(jobs) > 150 {
+				delete(jobs, k)
+			}
+		}
+	}
+	return j
+}
+
+// mcpToolDefs 是对外暴露的 MCP 工具
+func mcpToolDefs() []map[string]any {
+	return []map[string]any{
+		{
+			"name":        "run_on_pc",
+			"description": "在已连线的用户电脑上执行一条 PowerShell 命令并返回输出（需用户电脑上运行 bro_agent）",
+			"inputSchema": map[string]any{
+				"type": "object",
+				"properties": map[string]any{
+					"cmd":   map[string]any{"type": "string", "description": "要执行的命令，例如 Get-ChildItem C:\\"},
+					"agent": map[string]any{"type": "string", "description": "目标电脑标识，默认 default"},
+					"wait":  map[string]any{"type": "integer", "description": "等待结果的秒数，默认 30，最多 120"},
+				},
+				"required": []string{"cmd"},
+			},
+		},
+		{
+			"name":        "agent_status",
+			"description": "查看已连线的用户电脑（最近心跳时间）与最近任务",
+			"inputSchema": map[string]any{"type": "object", "properties": map[string]any{}},
+		},
+		{
+			"name":        "bro_license_status",
+			"description": "校验一张 DevAgentbro 许可证（DBRO1.…）是否有效",
+			"inputSchema": map[string]any{
+				"type":     "object",
+				"properties": map[string]any{"license": map[string]any{"type": "string"}},
+				"required": []string{"license"},
+			},
+		},
+	}
+}
+
+func runOnPC(args map[string]any, waitSec int) map[string]any {
+	cmd, _ := args["cmd"].(string)
+	agent, _ := args["agent"].(string)
+	if agent == "" {
+		agent = "default"
+	}
+	if strings.TrimSpace(cmd) == "" {
+		return map[string]any{"ok": false, "error": "cmd 为空"}
+	}
+	j := enqueue(agent, cmd)
+	deadline := time.Now().Add(time.Duration(waitSec) * time.Second)
+	for time.Now().Before(deadline) {
+		jobMu.Lock()
+		cur := *jobs[j.ID]
+		jobMu.Unlock()
+		if cur.Done {
+			return map[string]any{"ok": cur.OK, "job": cur.ID, "output": cur.Output}
+		}
+		time.Sleep(400 * time.Millisecond)
+	}
+	return map[string]any{"ok": false, "job": j.ID, "pending": true, "error": "还没等到电脑执行（agent 可能没开），任务已排队"}
+}
+
+
 func main() {
 	mux := http.NewServeMux()
 
@@ -229,6 +342,7 @@ func main() {
 			"bro_model":     broModel,
 			"pricing":       buyURL,
 			"license_alg":   "Ed25519 / DBRO1",
+			"agent_ready":   agentKey() != "",
 			"server_time":   time.Now().Format(time.RFC3339),
 		})
 	})
@@ -322,9 +436,212 @@ func main() {
 		})
 	})
 
+	// agent 心跳 / 取任务 / 交结果（用户电脑上的 bro_agent 调用）
+	mux.HandleFunc("/api/agent/next", func(w http.ResponseWriter, r *http.Request) {
+		cors(w)
+		if r.Method == http.MethodOptions {
+			w.WriteHeader(204)
+			return
+		}
+		if !authed(r) {
+			writeJSON(w, 401, map[string]any{"ok": false, "error": "缺少或错误的 X-Agent-Key"})
+			return
+		}
+		agent := r.URL.Query().Get("agent")
+		if agent == "" {
+			agent = "default"
+		}
+		seenMu.Lock()
+		agents[agent] = time.Now().Format(time.RFC3339)
+		seenMu.Unlock()
+		waitSec := 20
+		if v := r.URL.Query().Get("wait"); v != "" {
+			if n, err := time.ParseDuration(v + "s"); err == nil && n <= 60*time.Second {
+				waitSec = int(n.Seconds())
+			}
+		}
+		deadline := time.Now().Add(time.Duration(waitSec) * time.Second)
+		for {
+			jobMu.Lock()
+			var pick *job
+			for _, j := range jobs {
+				if !j.Done && j.Agent == agent && j.Output == "" && j.OK == false && j.Created != "" && !j.Done {
+					if pick == nil || j.ID < pick.ID {
+						pick = j
+					}
+				}
+			}
+			// 已被领取的标记：借用 Output 字段占位
+			if pick != nil {
+				pick.Output = "__taken__"
+				jobMu.Unlock()
+				writeJSON(w, 200, map[string]any{"ok": true, "job": map[string]any{"id": pick.ID, "cmd": pick.Cmd}})
+				return
+			}
+			jobMu.Unlock()
+			if time.Now().After(deadline) {
+				writeJSON(w, 200, map[string]any{"ok": true, "job": nil})
+				return
+			}
+			time.Sleep(400 * time.Millisecond)
+		}
+	})
+
+	mux.HandleFunc("/api/agent/result", func(w http.ResponseWriter, r *http.Request) {
+		cors(w)
+		if r.Method == http.MethodOptions {
+			w.WriteHeader(204)
+			return
+		}
+		if !authed(r) {
+			writeJSON(w, 401, map[string]any{"ok": false, "error": "缺少或错误的 X-Agent-Key"})
+			return
+		}
+		var body struct {
+			ID     string `json:"id"`
+			OK     bool   `json:"ok"`
+			Output string `json:"output"`
+		}
+		if err := json.NewDecoder(io.LimitReader(r.Body, 4<<20)).Decode(&body); err != nil {
+			writeJSON(w, 400, map[string]any{"ok": false, "error": "请求体不是合法 JSON"})
+			return
+		}
+		jobMu.Lock()
+		if j, ok := jobs[body.ID]; ok {
+			j.Done = true
+			j.OK = body.OK
+			j.Output = truncate(body.Output, 20000)
+		}
+		jobMu.Unlock()
+		writeJSON(w, 200, map[string]any{"ok": true})
+	})
+
+	mux.HandleFunc("/api/agent/run", func(w http.ResponseWriter, r *http.Request) {
+		cors(w)
+		if r.Method == http.MethodOptions {
+			w.WriteHeader(204)
+			return
+		}
+		if !authed(r) {
+			writeJSON(w, 401, map[string]any{"ok": false, "error": "缺少或错误的 X-Agent-Key"})
+			return
+		}
+		var body struct {
+			Cmd   string `json:"cmd"`
+			Agent string `json:"agent"`
+			Wait  int    `json:"wait"`
+		}
+		json.NewDecoder(io.LimitReader(r.Body, 1<<20)).Decode(&body)
+		if body.Wait <= 0 {
+			body.Wait = 30
+		}
+		if body.Wait > 120 {
+			body.Wait = 120
+		}
+		writeJSON(w, 200, runOnPC(map[string]any{"cmd": body.Cmd, "agent": body.Agent}, body.Wait))
+	})
+
+	mux.HandleFunc("/api/agent/jobs", func(w http.ResponseWriter, r *http.Request) {
+		cors(w)
+		if !authed(r) {
+			writeJSON(w, 401, map[string]any{"ok": false, "error": "缺少或错误的 X-Agent-Key"})
+			return
+		}
+		seenMu.Lock()
+		list := []map[string]any{}
+		for k, v := range agents {
+			list = append(list, map[string]any{"agent": k, "last_seen": v})
+		}
+		seenMu.Unlock()
+		jobMu.Lock()
+		recent := []job{}
+		for _, j := range jobs {
+			recent = append(recent, *j)
+			if len(recent) >= 20 {
+				break
+			}
+		}
+		jobMu.Unlock()
+		writeJSON(w, 200, map[string]any{"ok": true, "agents": list, "jobs": recent})
+	})
+
+	// MCP（JSON-RPC 2.0），供任何 MCP 客户端接进来驱动用户电脑
+	mux.HandleFunc("/mcp", func(w http.ResponseWriter, r *http.Request) {
+		cors(w)
+		if r.Method == http.MethodOptions {
+			w.WriteHeader(204)
+			return
+		}
+		if !authed(r) {
+			writeJSON(w, 401, map[string]any{"jsonrpc": "2.0", "error": map[string]any{"code": -32001, "message": "missing X-Agent-Key"}})
+			return
+		}
+		var req struct {
+			JSONRPC json.RawMessage `json:"jsonrpc"`
+			ID      any             `json:"id"`
+			Method  string          `json:"method"`
+			Params  json.RawMessage `json:"params"`
+		}
+		if err := json.NewDecoder(io.LimitReader(r.Body, 1<<20)).Decode(&req); err != nil {
+			writeJSON(w, 400, map[string]any{"jsonrpc": "2.0", "error": map[string]any{"code": -32700, "message": "parse error"}})
+			return
+		}
+		reply := func(result any) {
+			writeJSON(w, 200, map[string]any{"jsonrpc": "2.0", "id": req.ID, "result": result})
+		}
+		switch req.Method {
+		case "initialize":
+			reply(map[string]any{
+				"protocolVersion": "2025-06-18",
+				"capabilities":    map[string]any{"tools": map[string]any{}},
+				"serverInfo":      map[string]any{"name": "devagentbro", "version": "1.1.0"},
+			})
+		case "tools/list":
+			reply(map[string]any{"tools": mcpToolDefs()})
+		case "tools/call":
+			var p struct {
+				Name      string         `json:"name"`
+				Arguments map[string]any `json:"arguments"`
+			}
+			json.Unmarshal(req.Params, &p)
+			var out any
+			switch p.Name {
+			case "run_on_pc":
+				wait := 30
+				if v, ok := p.Arguments["wait"].(float64); ok && v > 0 {
+					wait = int(v)
+				}
+				out = runOnPC(p.Arguments, wait)
+			case "agent_status":
+				seenMu.Lock()
+				list := []map[string]any{}
+				for k, v := range agents {
+					list = append(list, map[string]any{"agent": k, "last_seen": v})
+				}
+				seenMu.Unlock()
+				out = map[string]any{"ok": true, "agents": list}
+			case "bro_license_status":
+				lic, _ := p.Arguments["license"].(string)
+				info, err := verifyLicense(lic)
+				if err != nil {
+					out = map[string]any{"ok": false, "error": err.Error()}
+				} else {
+					out = map[string]any{"ok": true, "license": info}
+				}
+			default:
+				writeJSON(w, 200, map[string]any{"jsonrpc": "2.0", "id": req.ID, "error": map[string]any{"code": -32601, "message": "unknown tool"}})
+				return
+			}
+			reply(map[string]any{"content": []map[string]any{{"type": "text", "text": fmt.Sprint(out)}}, "isError": false})
+		default:
+			writeJSON(w, 200, map[string]any{"jsonrpc": "2.0", "id": req.ID, "error": map[string]any{"code": -32601, "message": "method not found"}})
+		}
+	})
+
 	mux.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
 		cors(w)
-		writeJSON(w, 200, map[string]any{"ok": true, "service": "devagentbro-api", "endpoints": []string{"/api/status", "/api/chat", "/api/bro"}})
+		writeJSON(w, 200, map[string]any{"ok": true, "service": "devagentbro-api", "version": "1.1.0",
+			"endpoints": []string{"/api/status", "/api/chat", "/api/bro", "/api/agent/next", "/api/agent/result", "/api/agent/run", "/api/agent/jobs", "/mcp"}})
 	})
 
 	port := os.Getenv("PORT")

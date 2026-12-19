@@ -10,3 +10,6 @@ config.json
 data/index.json
 license.sk
 license.key
+
+cloud/agent/agent.log
+cloud/agent/agent.err
