@@ -2,6 +2,7 @@ package main
 
 import (
 	"crypto/ed25519"
+	"crypto/rand"
 	"encoding/base64"
 	"encoding/hex"
 	"encoding/json"
@@ -321,7 +322,97 @@ func runOnPC(args map[string]any, waitSec int) map[string]any {
 }
 
 
+// ---------- API Key 计量与每日配额 ----------
+
+type apiKey struct {
+	Key   string `json:"key"`
+	Email string `json:"email"`
+	Daily int    `json:"daily"`
+	Plan  string `json:"plan"`
+	Used  int    `json:"used"`
+	Day   string `json:"day"`
+}
+
+var (
+	keyMu  sync.Mutex
+	keyMap = map[string]*apiKey{}
+)
+
+func randRead(b []byte) { rand.Read(b) }
+
+func todayCST() string {
+	return time.Now().In(time.FixedZone("CST", 8*3600)).Format("2006-01-02")
+}
+
+func resetIfNewDay(k *apiKey) {
+	d := todayCST()
+	if k.Day != d {
+		k.Day = d
+		k.Used = 0
+	}
+}
+
+// seedKeys 从参数 API_KEYS 载入（JSON: [{"key":"dbk_x","email":"a@b","daily":50}]）
+func seedKeys() {
+	raw := getParam("API_KEYS")
+	if raw == "" {
+		return
+	}
+	var list []apiKey
+	if json.Unmarshal([]byte(raw), &list) != nil {
+		return
+	}
+	keyMu.Lock()
+	defer keyMu.Unlock()
+	for _, k := range list {
+		if k.Key == "" {
+			continue
+		}
+		cp := k
+		if ex, ok := keyMap[k.Key]; ok {
+			ex.Email, ex.Daily, ex.Plan = k.Email, k.Daily, k.Plan
+			continue
+		}
+		cp.Day = todayCST()
+		cp.Used = 0
+		keyMap[k.Key] = &cp
+	}
+}
+
+// meter 对带 X-Api-Key 的请求计数并限流；返回 (放行?, HTTP 码, 配额信息)
+func meter(r *http.Request) (bool, int, map[string]any) {
+	k := strings.TrimSpace(r.Header.Get("X-Api-Key"))
+	if k == "" {
+		return true, 200, nil // 网页版走网关 Token，不计费
+	}
+	keyMu.Lock()
+	defer keyMu.Unlock()
+	ak, ok := keyMap[k]
+	if !ok {
+		return false, 401, map[string]any{"error": "API Key 无效", "hint": "购买后由我们发放 dbk_ 开头的 Key"}
+	}
+	resetIfNewDay(ak)
+	if ak.Daily > 0 && ak.Used >= ak.Daily {
+		return false, 429, map[string]any{
+			"error": "今日配额已用完", "daily": ak.Daily, "used": ak.Used,
+			"reset": "次日 00:00 (UTC+8)", "upgrade": "https://tiana-wwmgti3duud3.pages.dev/api.html",
+		}
+	}
+	ak.Used++
+	return true, 200, map[string]any{"daily": ak.Daily, "used": ak.Used, "left": ak.Daily - ak.Used, "email": ak.Email, "plan": ak.Plan}
+}
+
+func setQuotaHeaders(w http.ResponseWriter, info map[string]any) {
+	if info == nil {
+		return
+	}
+	w.Header().Set("X-Quota-Daily", fmt.Sprint(info["daily"]))
+	w.Header().Set("X-Quota-Used", fmt.Sprint(info["used"]))
+	w.Header().Set("X-Quota-Left", fmt.Sprint(info["left"]))
+}
+
 func main() {
+	seedKeys()
 	mux := http.NewServeMux()
 
 	mux.HandleFunc("/api/status", func(w http.ResponseWriter, r *http.Request) {
@@ -375,12 +466,18 @@ func main() {
 			writeJSON(w, 400, map[string]any{"ok": false, "error": "messages 为空"})
 			return
 		}
-		answer, usage, err := upstreamChat(req.Base, req.Key, req.Model, req.Messages, req.MaxTokens)
-		if err != nil {
-			writeJSON(w, 502, map[string]any{"ok": false, "error": err.Error()})
+		okQ, code, qinfo := meter(r)
+		if !okQ {
+			writeJSON(w, code, map[string]any{"ok": false, "error": qinfo["error"], "quota": qinfo})
 			return
 		}
-		writeJSON(w, 200, map[string]any{"ok": true, "mode": "free", "model": req.Model, "answer": answer, "usage": usage})
+		setQuotaHeaders(w, qinfo)
+		answer, usage, err := upstreamChat(req.Base, req.Key, req.Model, req.Messages, req.MaxTokens)
+		if err != nil {
+			writeJSON(w, 502, map[string]any{"ok": false, "error": err.Error(), "quota": qinfo})
+			return
+		}
+		writeJSON(w, 200, map[string]any{"ok": true, "mode": "free", "model": req.Model, "answer": answer, "usage": usage, "quota": qinfo})
 	})
 
 	// 付费：Bro 模式
@@ -636,6 +733,67 @@ func main() {
 		default:
 			writeJSON(w, 200, map[string]any{"jsonrpc": "2.0", "id": req.ID, "error": map[string]any{"code": -32601, "message": "method not found"}})
 		}
+	})
+
+	// 发 Key / 查配额（管理接口用 AGENT_KEY 保护）
+	mux.HandleFunc("/api/admin/key", func(w http.ResponseWriter, r *http.Request) {
+		cors(w)
+		if r.Method == http.MethodOptions {
+			w.WriteHeader(204)
+			return
+		}
+		if !authed(r) {
+			writeJSON(w, 401, map[string]any{"ok": false, "error": "缺少或错误的 X-Agent-Key"})
+			return
+		}
+		var body struct {
+			Email string `json:"email"`
+			Daily int    `json:"daily"`
+			Plan  string `json:"plan"`
+		}
+		json.NewDecoder(io.LimitReader(r.Body, 1<<20)).Decode(&body)
+		if body.Daily <= 0 {
+			body.Daily = 50
+		}
+		if body.Plan == "" {
+			switch {
+			case body.Daily >= 5000:
+				body.Plan = "enterprise"
+			case body.Daily >= 500:
+				body.Plan = "team"
+			default:
+				body.Plan = "starter"
+			}
+		}
+		buf := make([]byte, 12)
+		randRead(buf)
+		key := "dbk_" + hex.EncodeToString(buf)
+		keyMu.Lock()
+		keyMap[key] = &apiKey{Key: key, Email: body.Email, Daily: body.Daily, Plan: body.Plan, Day: todayCST()}
+		keyMu.Unlock()
+		writeJSON(w, 200, map[string]any{"ok": true, "key": key, "daily": body.Daily, "plan": body.Plan,
+			"note": "Key 存在函数内存里，重启会丢；要长期有效就写进函数参数 API_KEYS"})
+	})
+
+	mux.HandleFunc("/api/quota", func(w http.ResponseWriter, r *http.Request) {
+		cors(w)
+		k := strings.TrimSpace(r.Header.Get("X-Api-Key"))
+		if k == "" {
+			k = r.URL.Query().Get("key")
+		}
+		keyMu.Lock()
+		ak, ok := keyMap[k]
+		var out map[string]any
+		if ok {
+			resetIfNewDay(ak)
+			out = map[string]any{"ok": true, "email": ak.Email, "plan": ak.Plan, "daily": ak.Daily, "used": ak.Used, "left": ak.Daily - ak.Used, "day": ak.Day}
+		}
+		keyMu.Unlock()
+		if !ok {
+			writeJSON(w, 404, map[string]any{"ok": false, "error": "没有这个 Key"})
+			return
+		}
+		writeJSON(w, 200, out)
 	})
 
 	mux.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
