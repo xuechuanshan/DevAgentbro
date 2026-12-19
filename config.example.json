@@ -1,0 +1,38 @@
+{
+  "_说明": "复制成 config.json 生效。skill_roots 留空则用内置默认扫描路径；导师相关项也可以用同名环境变量覆盖。网关用 teacher.gateway 选：deepseek / chatanywhere / openrouter / ollama。",
+  "skill_roots": [
+    "C:/Users/iron_XJ/AppData/Local/Doubao/User Data/Profile 3/.doubao/agent_mode/workspace/.skills",
+    "C:/Users/iron_XJ/Doubao/skills",
+    "C:/Users/iron_XJ/.agents/skills"
+  ],
+  "model": {
+    "base_url": "http://127.0.0.1:11434/v1",
+    "name": "devagentbro",
+    "_说明": "devagentbro 是 models/Modelfile.bro 构建出来的本机模型（27 篇语料训练），ollama create devagentbro -f models/Modelfile.bro"
+  },
+  "teacher": {
+    "gateway": "chatanywhere",
+    "base_url": "https://api.chatanywhere.tech/v1",
+    "model": "deepseek-chat",
+    "api_key_env": "DEVAGENT_TEACHER_API_KEY",
+    "_说明": "默认走免费中转 chatanywhere（GitHub 项目 GPT_API_free 的 key）。想用官方 DeepSeek V4.1 Flash 就把 gateway 改成 deepseek、model 改成 deepseek-flash。模型名拿不准先跑 python teacher.py --probe",
+    "_免费替代": {
+      "chatanywhere": {
+        "base_url": "https://api.chatanywhere.tech/v1",
+        "model": "deepseek-chat",
+        "拿 key": "GitHub 仓库 chatanywhere/GPT_API_free 的 README 里自助领取，免费额度"
+      },
+      "openrouter": {
+        "base_url": "https://openrouter.ai/api/v1",
+        "model": "deepseek/deepseek-chat-v3.1:free",
+        "拿 key": "openrouter.ai 注册后建 key，带 :free 后缀的型号不花钱"
+      },
+      "ollama": {
+        "base_url": "http://127.0.0.1:11434/v1",
+        "model": "deepseek-r1:32b",
+        "拿 key": "不需要，直接本机跑"
+      }
+    }
+  }
+}
+
