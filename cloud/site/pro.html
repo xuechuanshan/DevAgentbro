@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevAgentbro Pro · 购买</title>
+<style>
+:root{--bg:#0a0d16;--panel:#111726;--line:#1f2940;--txt:#e8eefc;--dim:#8b9ab5;--blue:#4f9dff;--gold:#ffd166;--ok:#38d39f}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1100px 520px at 12% -8%,#17233d 0,transparent 60%),var(--bg);color:var(--txt);
+  font:15px/1.65 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 56px}
+a{color:var(--blue)}
+h1{font-size:26px;margin:10px 0 6px}
+.sub{color:var(--dim);margin-bottom:22px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:20px 0}
+.plan{background:linear-gradient(180deg,#121a2b,#0e1524);border:1px solid var(--line);border-radius:14px;padding:18px}
+.plan.pro{border-color:#2b4676;box-shadow:0 0 0 1px #1d3557aa inset}
+.price{font-size:30px;font-weight:700;margin:6px 0}
+.price small{font-size:13px;color:var(--dim);font-weight:400}
+ul{margin:10px 0 0;padding-left:18px;color:#cfd9ee;font-size:14px}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+th{background:#0f1728;color:var(--dim);font-weight:600}
+.steps{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:18px}
+.steps ol{padding-left:20px}
+code{background:#0b111d;border:1px solid var(--line);border-radius:5px;padding:1px 6px;font-size:13px}
+.btn{display:inline-block;margin-top:12px;padding:11px 20px;border-radius:10px;border:1px solid #2b4676;
+  background:linear-gradient(180deg,#2a4b7c,#1b3253);color:#fff;text-decoration:none}
+.note{color:var(--dim);font-size:13px;margin-top:14px}
+.tag{display:inline-block;font-size:12px;color:var(--gold);border:1px solid #6b5327;background:#1a1608;border-radius:999px;padding:2px 10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="tag">付费版</span>
+  <h1>DevAgentbro Pro</h1>
+  <div class="sub">训练过的开发助手，会写代码、跑命令、讲二进制；带出处检索，离线可跑。<a href="/">← 回到在线版</a></div>
+
+  <div class="plans">
+    <div class="plan">
+      <div style="color:var(--dim);font-size:13px">个人版</div>
+      <div class="price">¥99 <small>/ 年</small></div>
+      <ul>
+        <li>4.7 GB 训练模型（Qwen2.5-7B + 我们的语料）</li>
+        <li>43 篇语料 / 8208 段检索，答完给出处</li>
+        <li>1 台设备激活</li>
+        <li>命令行 + 本地网页版</li>
+      </ul>
+    </div>
+    <div class="plan pro">
+      <div style="color:var(--gold);font-size:13px">团队版（推荐）</div>
+      <div class="price">¥399 <small>/ 年</small></div>
+      <ul>
+        <li>个人版全部能力</li>
+        <li>5 台设备激活</li>
+        <li>MCP 接口：可接 Claude / Cursor 等客户端</li>
+        <li>远程执行通道（run_on_pc）</li>
+        <li>优先答疑</li>
+      </ul>
+    </div>
+  </div>
+
+  <table>
+    <tr><th>能力</th><th>免费网页版</th><th>Pro</th></tr>
+    <tr><td>换模型（DeepSeek / OpenAI / 通义 / 本机 Ollama）</td><td>✅ 自带 Key</td><td>✅</td></tr>
+    <tr><td>回答带语料出处</td><td>—</td><td>✅</td></tr>
+    <tr><td>训练过的本地模型</td><td>—</td><td>✅</td></tr>
+    <tr><td>完全离线</td><td>—</td><td>✅</td></tr>
+    <tr><td>MCP / 远程执行</td><td>—</td><td>✅ 团队版</td></tr>
+    <tr><td>许可证</td><td>不需要</td><td>Ed25519 签名，服务端验签</td></tr>
+  </table>
+
+  <div class="steps">
+    <b>怎么买</b>
+    <ol>
+      <li>发邮件到 <a href="mailto:xuechuanshan@gmail.com?subject=购买 DevAgentbro Pro">xuechuanshan@gmail.com</a>，主题写「购买 DevAgentbro Pro」，注明个人版或团队版、要激活几台</li>
+      <li>回复里给你收款方式；付款后 24 小时内签发许可证（形如 <code>DBRO1.…</code>）</li>
+      <li>拿到 key 后：本地网页版填进「Bro 模式」，或 <code>set DEVAGENTBRO_LICENSE=DBRO1.…</code>，立刻生效</li>
+    </ol>
+    <a class="btn" href="mailto:xuechuanshan@gmail.com?subject=购买 DevAgentbro Pro&body=版本：个人版/团队版%0A设备数：%0A用途：">发邮件下单</a>
+  </div>
+
+  <div class="note">
+    许可证由我们私钥签名，公钥在仓库里（<code>license.pub</code>），任何人可以离线验证真伪；改一个字符就验不过。<br>
+    源码与语料开放在 <a href="https://github.com/xuechuanshan/DevAgentbro" target="_blank" rel="noopener">github.com/xuechuanshan/DevAgentbro</a>，付费买的是训练好的模型权重、许可以及托管服务的额度。<br>
+    7 天内不满意可退，退款后许可证立即作废。
+  </div>
+</div>
+</body>
+</html>
