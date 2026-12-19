@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DevAgentbro · 网页版</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1020'/%3E%3Cpath d='M26 70V30h16c12 0 20 8 20 20s-8 20-20 20H26z' fill='none' stroke='%234f9dff' stroke-width='8'/%3E%3Ccircle cx='72' cy='34' r='7' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0a0d16; --panel:#111726; --line:#1f2940; --txt:#e8eefc; --dim:#8b9ab5;
+  --blue:#4f9dff; --gold:#ffd166; --ok:#38d39f; --warn:#ff7a7a;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;background:radial-gradient(1200px 600px at 15% -10%,#17233d 0%,transparent 60%),
+  radial-gradient(900px 500px at 100% 0%,#1b1633 0%,transparent 55%),var(--bg);
+  color:var(--txt);font:15px/1.6 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+}
+.wrap{max-width:960px;margin:0 auto;padding:22px 18px 40px}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.logo{width:34px;height:34px;border-radius:9px;background:linear-gradient(145deg,#1b2740,#0d1322);
+  border:1px solid var(--line);display:grid;place-items:center;font-weight:700;color:var(--blue)}
+h1{font-size:18px;margin:0;font-weight:650;letter-spacing:.2px}
+.sub{color:var(--dim);font-size:12.5px}
+.pill{margin-left:auto;font-size:12px;color:var(--dim);border:1px solid var(--line);
+  padding:4px 10px;border-radius:999px;background:#0d1322;display:flex;gap:6px;align-items:center}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--dim)}
+.dot.on{background:var(--ok);box-shadow:0 0 8px var(--ok)}
+.card{background:linear-gradient(180deg,#121a2b,#0e1524);border:1px solid var(--line);
+  border-radius:14px;padding:14px 16px;margin-bottom:14px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tab{flex:1;text-align:center;padding:9px 10px;border-radius:10px;border:1px solid var(--line);
+  background:#0d1322;color:var(--dim);cursor:pointer;font-size:13.5px;transition:.15s;user-select:none}
+.tab.active{background:linear-gradient(180deg,#1b2c4a,#132038);color:var(--txt);border-color:#2b4676}
+.tab .tag{font-size:11px;color:var(--gold);display:block}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.row>label{flex:1;min-width:190px;display:block;font-size:12.5px;color:var(--dim)}
+input,select,textarea{width:100%;margin-top:5px;padding:9px 11px;border-radius:9px;border:1px solid var(--line);
+  background:#0b111d;color:var(--txt);font:14px/1.5 inherit;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#2f538c;box-shadow:0 0 0 3px #1d3557aa}
+.hint{color:var(--dim);font-size:12px;margin-top:2px}
+.btn{padding:9px 16px;border-radius:10px;border:1px solid #2b4676;background:linear-gradient(180deg,#2a4b7c,#1b3253);
+  color:#fff;cursor:pointer;font-size:14px;transition:.15s}
+.btn:hover{filter:brightness(1.12)}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.btn.ghost{background:#0d1322;border-color:var(--line);color:var(--dim)}
+.chat{display:flex;flex-direction:column;gap:12px;min-height:260px;max-height:56vh;overflow:auto;padding:4px 2px}
+.msg{display:flex;gap:10px;align-items:flex-start}
+.msg .who{width:26px;height:26px;border-radius:8px;flex:0 0 26px;display:grid;place-items:center;
+  font-size:12px;font-weight:700;background:#16233a;color:var(--blue);border:1px solid var(--line)}
+.msg.user .who{color:var(--gold)}
+.msg .body{background:#0f1728;border:1px solid var(--line);border-radius:12px;padding:10px 13px;
+  white-space:pre-wrap;word-break:break-word;max-width:100%}
+.msg.user .body{background:#151f33}
+.meta{color:var(--dim);font-size:11.5px;margin-top:6px}
+.composer{display:flex;gap:10px;align-items:flex-end;margin-top:12px}
+.composer textarea{resize:vertical;min-height:52px;max-height:180px}
+.paywall{border:1px dashed #6b5327;background:#1a1608;color:#ffe3a3;border-radius:12px;padding:12px 14px;font-size:13.5px}
+.paywall a{color:var(--gold)}
+.err{color:var(--warn);font-size:13px}
+footer{color:var(--dim);font-size:12px;text-align:center;margin-top:8px}
+code{background:#0b111d;border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">D</div>
+    <div>
+      <h1>DevAgentbro · 网页版</h1>
+      <div class="sub">不用装 DevAgent，打开就能问；模型可以换，Bro 版需要许可证</div>
+    </div>
+    <div class="pill"><span class="dot" id="dot"></span><span id="statusText">连接中…</span></div>
+  </header>
+
+  <section class="card">
+    <div class="tabs">
+      <div class="tab active" data-mode="free">自带模型 <span class="tag">免费</span></div>
+      <div class="tab" data-mode="bro">Bro 模式 <span class="tag">付费</span></div>
+    </div>
+
+    <div id="freePane">
+      <div class="row">
+        <label>服务商
+          <select id="preset">
+            <option value="https://api.deepseek.com/v1|deepseek-chat">DeepSeek</option>
+            <option value="https://api.openai.com/v1|gpt-4o-mini">OpenAI</option>
+            <option value="https://dashscope.aliyuncs.com/compatible-mode/v1|qwen-plus">通义千问（兼容模式）</option>
+            <option value="https://api.moonshot.cn/v1|moonshot-v1-8k">Moonshot</option>
+            <option value="http://localhost:11434/v1|devagentbro">本机 Ollama</option>
+            <option value="custom|">自定义…</option>
+          </select>
+        </label>
+        <label>模型名
+          <input id="model" placeholder="deepseek-chat" autocomplete="off">
+        </label>
+      </div>
+      <div class="row">
+        <label>接口地址（OpenAI 兼容 /v1）
+          <input id="base" placeholder="https://api.deepseek.com/v1" autocomplete="off">
+        </label>
+        <label>API Key
+          <input id="key" type="password" placeholder="sk-... 只存在你自己的浏览器里" autocomplete="off">
+        </label>
+      </div>
+      <div class="hint">Key 只保存在本机 localStorage，请求经本站网关转发到你自己选的服务商，我们不落库、不记录。</div>
+    </div>
+
+    <div id="broPane" style="display:none">
+      <div class="row">
+        <label>许可证（DBRO1.…）
+          <input id="license" placeholder="DBRO1.eyJlbWFpbCI6..." autocomplete="off">
+        </label>
+      </div>
+      <div class="hint">Bro 模式的模型与密钥由本站托管，你只需要一张许可证。还没买？见
+        <a href="https://github.com/xuechuanshan/DevAgentbro/blob/main/PRICING.md" target="_blank" rel="noopener" style="color:var(--gold)">PRICING.md</a>
+        （个人版 ¥99/年、团队版 ¥399/年）。
+      </div>
+      <div id="broState" class="hint"></div>
+    </div>
+
+    <div class="row" style="margin:12px 0 0">
+      <button class="btn" id="saveBtn" style="align-self:flex-end">保存设置</button>
+      <button class="btn ghost" id="clearBtn" style="align-self:flex-end">清空对话</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="chat" id="chat"></div>
+    <div class="composer">
+      <textarea id="input" placeholder="例如：awk 怎么按第二列求和？/ 讲一下补码里 -1 的位表示"></textarea>
+      <button class="btn" id="send">发送</button>
+    </div>
+    <div class="meta" id="meta"></div>
+  </section>
+
+  <footer>DevAgentbro · <span id="ver">v1.0.0</span> · 语料与模型来自 github.com/xuechuanshan/DevAgentbro</footer>
+</div>
+
+<script>
+const FN_BASE = "https://ep-30bzptkv3mpw1ysf2rn0eqampd.ep.tianacloud.com";
+const FN_TOKEN = "tia_1cNH2dgE-yE5J6b8byDEbJq26oMBm4Tyzzrqy7ESd5cg";
+const PRICING = "https://github.com/xuechuanshan/DevAgentbro/blob/main/PRICING.md";
+
+const $ = (id) => document.getElementById(id);
+const store = {
+  get(k, d) { try { const v = localStorage.getItem("dbro:" + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem("dbro:" + k, JSON.stringify(v)); } catch (e) {} }
+};
+
+let state = {
+  mode: store.get("mode", "free"),
+  base: store.get("base", "https://api.deepseek.com/v1"),
+  model: store.get("model", "deepseek-chat"),
+  key: store.get("key", ""),
+  license: store.get("license", ""),
+  messages: []
+};
+
+function api(path, body) {
+  return fetch(FN_BASE.replace(/\/$/, "") + path, {
+    method: body ? "POST" : "GET",
+    credentials: "omit",
+    headers: Object.assign({ "Content-Type": "application/json" }, FN_TOKEN && FN_TOKEN.indexOf("__") !== 0 ? { "Authorization": "Bearer " + FN_TOKEN } : {}),
+    body: body ? JSON.stringify(body) : undefined
+  }).then(async (r) => {
+    const data = await r.json().catch(() => ({}));
+    return { status: r.status, data };
+  });
+}
+
+function syncUI() {
+  document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.mode === state.mode));
+  $("freePane").style.display = state.mode === "free" ? "" : "none";
+  $("broPane").style.display = state.mode === "bro" ? "" : "none";
+  $("base").value = state.base; $("model").value = state.model;
+  $("key").value = state.key; $("license").value = state.license;
+  const p = $("preset");
+  const hit = [...p.options].find((o) => o.value === state.base + "|" + state.model);
+  p.value = hit ? hit.value : "custom|";
+  render();
+}
+
+function render() {
+  const box = $("chat");
+  box.innerHTML = "";
+  if (!state.messages.length) {
+    box.innerHTML = '<div class="hint">还没有对话。先在下面填好（或保留）模型和 Key，再提问。</div>';
+  }
+  state.messages.forEach((m) => {
+    const el = document.createElement("div");
+    el.className = "msg " + m.role;
+    const who = document.createElement("div");
+    who.className = "who";
+    who.textContent = m.role === "user" ? "你" : (m.mode === "bro" ? "B" : "A");
+    const body = document.createElement("div");
+    body.className = "body";
+    body.textContent = m.content;
+    el.appendChild(who); el.appendChild(body);
+    box.appendChild(el);
+  });
+  box.scrollTop = box.scrollHeight;
+}
+
+async function send() {
+  const text = $("input").value.trim();
+  if (!text) return;
+  $("input").value = "";
+  state.messages.push({ role: "user", content: text });
+  render();
+  $("send").disabled = true;
+  $("meta").textContent = state.mode === "bro" ? "Bro 正在想…" : "模型正在想…";
+  const t0 = Date.now();
+  try {
+    const history = state.messages.filter((m) => m.role === "user" || m.role === "assistant")
+      .slice(-10).map((m) => ({ role: m.role, content: m.content }));
+    let res;
+    if (state.mode === "bro") {
+      res = await api("/api/bro", { license: state.license, messages: history });
+    } else {
+      res = await api("/api/chat", { base: state.base, key: state.key, model: state.model, messages: history });
+    }
+    const secs = ((Date.now() - t0) / 1000).toFixed(1);
+    if (res.data && res.data.ok) {
+      state.messages.push({ role: "assistant", content: res.data.answer, mode: res.data.mode });
+      const lic = res.data.license ? ` · 许可证 ${res.data.license.plan} 剩 ${res.data.license.days_left} 天` : "";
+      $("meta").textContent = `${res.data.model || ""} · ${secs}s${lic}`;
+      if (state.mode === "bro") $("broState").innerHTML = `许可证有效：${res.data.license.plan}，到期 ${res.data.license.exp}（剩 ${res.data.license.days_left} 天）`;
+    } else if (res.data && res.data.paywall) {
+      state.messages.push({ role: "assistant", content: "【需要许可证】" + res.data.error + "\n购买说明：" + PRICING, mode: "bro" });
+      $("meta").textContent = "402 · 未授权";
+      $("broState").innerHTML = '<span class="err">' + (res.data.error || "许可证无效") + "</span>";
+    } else {
+      state.messages.push({ role: "assistant", content: "出错了：" + ((res.data && res.data.error) || ("HTTP " + res.status)), mode: state.mode });
+      $("meta").textContent = "请求失败 · " + secs + "s";
+    }
+  } catch (e) {
+    state.messages.push({ role: "assistant", content: "网络错误：" + e.message, mode: state.mode });
+    $("meta").textContent = "网络错误";
+  } finally {
+    $("send").disabled = false;
+    render();
+  }
+}
+
+document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => {
+  state.mode = t.dataset.mode; store.set("mode", state.mode); syncUI();
+}));
+
+$("preset").addEventListener("change", (e) => {
+  const [b, m] = e.target.value.split("|");
+  if (b !== "custom") { $("base").value = b; $("model").value = m; }
+});
+
+$("saveBtn").addEventListener("click", () => {
+  state.base = $("base").value.trim().replace(/\/$/, "");
+  state.model = $("model").value.trim();
+  state.key = $("key").value.trim();
+  state.license = $("license").value.trim();
+  store.set("base", state.base); store.set("model", state.model);
+  store.set("key", state.key); store.set("license", state.license);
+  $("meta").textContent = "设置已保存到本机";
+});
+
+$("clearBtn").addEventListener("click", () => { state.messages = []; $("meta").textContent = ""; render(); });
+$("send").addEventListener("click", send);
+$("input").addEventListener("keydown", (e) => {
+  if ((e.metaKey || e.ctrlKey) && e.key === "Enter") send();
+});
+
+(async function boot() {
+  syncUI();
+  try {
+    const res = await api("/api/status");
+    const d = res.data || {};
+    $("dot").className = "dot on";
+    $("statusText").textContent = d.bro_ready ? "网关在线 · Bro 就绪" : "网关在线 · Bro 待配置";
+    $("ver").textContent = "v" + (d.version || "1.0.0");
+  } catch (e) {
+    $("dot").className = "dot";
+    $("statusText").textContent = "网关离线";
+  }
+})();
+</script>
+</body>
+</html>
