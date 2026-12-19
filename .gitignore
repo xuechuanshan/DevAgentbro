@@ -8,3 +8,5 @@ err.log
 config.json
 .venv/
 data/index.json
+license.sk
+license.key

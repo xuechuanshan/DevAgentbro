@@ -17,6 +17,7 @@ import llm_client
 import skills as skillsmod
 import teacher
 import tools
+from bro import license as brolic
 
 JOBS = {}
 JOBS_LOCK = threading.Lock()
@@ -183,6 +184,13 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
+    gate = brolic.check()
+    if not gate["ok"]:
+        print(brolic.paywall_text(gate.get("reason", "")))
+        print("\nDevAgentbro 已锁定：没有有效许可证，服务不启动。")
+        return 2
+    info = gate["info"]
+    print("许可证： %s / %s / 剩 %s 天" % (info.get("email"), info.get("plan"), info.get("days_left")))
     os.makedirs(tools.WORKSPACE, exist_ok=True)
     srv = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
     cfg = llm_client.config()
@@ -196,4 +204,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
+

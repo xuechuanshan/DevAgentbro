@@ -15,7 +15,7 @@ class TestCorpus(unittest.TestCase):
         for s in corpus.SOURCES:
             self.assertTrue(s["url"].startswith("http"))
             self.assertIn("license", s)
-            self.assertIn(s["kind"], ("gutenberg", "wiki"))
+            self.assertIn(s["kind"], ("gutenberg", "wiki", "arxiv"))
 
     def test_topic_cover_three_subjects(self):
         topics = {s["topic"] for s in corpus.SOURCES}

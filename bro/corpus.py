@@ -14,6 +14,154 @@ UA = "ObsidianMentor/1.0 (educational corpus builder)"
 
 SOURCES = [
     {
+        "id": "gutenberg-44884",
+        "title": "The Geography of Strabo, Volume 1",
+        "kind": "gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/44884/pg44884.txt",
+        "license": "Public domain (Project Gutenberg)",
+        "topic": "地理",
+        "tags": "地理 古典地理学 地形 电子书",
+    },
+    {
+        "id": "gutenberg-50671",
+        "title": "Earth Features and Their Meaning",
+        "kind": "gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/50671/pg50671.txt",
+        "license": "Public domain (Project Gutenberg)",
+        "topic": "地理",
+        "tags": "地理 自然地理 地貌 地质 电子书",
+    },
+    {
+        "id": "gutenberg-67684",
+        "title": "Views of Nature",
+        "kind": "gutenberg",
+        "url": "https://www.gutenberg.org/cache/epub/67684/pg67684.txt",
+        "license": "Public domain (Project Gutenberg)",
+        "topic": "地理",
+        "tags": "地理 自然观察 气候 植被 电子书",
+    },
+    {
+        "id": "wiki-geography",
+        "title": "地理学",
+        "kind": "wiki",
+        "url": "https://zh.wikipedia.org/w/index.php?title=%E5%9C%B0%E7%90%86%E5%AD%A6&action=raw",
+        "license": "CC BY-SA 4.0 (Wikipedia)",
+        "topic": "地理",
+        "tags": "地理 学科 自然地理 人文地理",
+    },
+    {
+        "id": "wiki-climate",
+        "title": "气候",
+        "kind": "wiki",
+        "url": "https://zh.wikipedia.org/w/index.php?title=%E6%B0%94%E5%80%99&action=raw",
+        "license": "CC BY-SA 4.0 (Wikipedia)",
+        "topic": "地理",
+        "tags": "地理 气候 气温 降水",
+    },
+    {
+        "id": "wiki-monsoon",
+        "title": "季风",
+        "kind": "wiki",
+        "url": "https://zh.wikipedia.org/w/index.php?title=%E5%AD%A3%E9%A3%8E&action=raw",
+        "license": "CC BY-SA 4.0 (Wikipedia)",
+        "topic": "地理",
+        "tags": "地理 季风 环流 降水",
+    },
+    {
+        "id": "wiki-extratropical",
+        "title": "温带气旋",
+        "kind": "wiki",
+        "url": "https://zh.wikipedia.org/w/index.php?title=%E6%B8%A9%E5%B8%A6%E6%B0%94%E6%97%8B&action=raw",
+        "license": "CC BY-SA 4.0 (Wikipedia)",
+        "topic": "地理",
+        "tags": "地理 气旋 锋面 天气",
+    },
+    {
+        "id": "wiki-current",
+        "title": "洋流",
+        "kind": "wiki",
+        "url": "https://zh.wikipedia.org/w/index.php?title=%E6%B4%8B%E6%B5%81&action=raw",
+        "license": "CC BY-SA 4.0 (Wikipedia)",
+        "topic": "地理",
+        "tags": "地理 洋流 海洋 气候",
+    },
+    {
+        "id": "wiki-river",
+        "title": "河流",
+        "kind": "wiki",
+        "url": "https://zh.wikipedia.org/w/index.php?title=%E6%B2%B3%E6%B5%81&action=raw",
+        "license": "CC BY-SA 4.0 (Wikipedia)",
+        "topic": "地理",
+        "tags": "地理 河流 地貌 水文",
+    },
+    {
+        "id": "wiki-desert",
+        "title": "沙漠",
+        "kind": "wiki",
+        "url": "https://zh.wikipedia.org/w/index.php?title=%E6%B2%99%E6%BC%A0&action=raw",
+        "license": "CC BY-SA 4.0 (Wikipedia)",
+        "topic": "地理",
+        "tags": "地理 沙漠 干旱 风蚀",
+    },
+    {
+        "id": "wiki-plate",
+        "title": "板块构造",
+        "kind": "wiki",
+        "url": "https://zh.wikipedia.org/w/index.php?title=%E6%9D%BF%E5%9D%97%E6%9E%84%E9%80%A0&action=raw",
+        "license": "CC BY-SA 4.0 (Wikipedia)",
+        "topic": "地理",
+        "tags": "地理 板块 地震 造山",
+    },
+    {
+        "id": "wiki-precip",
+        "title": "降水",
+        "kind": "wiki",
+        "url": "https://zh.wikipedia.org/w/index.php?title=%E9%99%8D%E6%B0%B4&action=raw",
+        "license": "CC BY-SA 4.0 (Wikipedia)",
+        "topic": "地理",
+        "tags": "地理 降水 雨 气候",
+    },
+    {
+        "id": "arxiv-1706.03762",
+        "arxiv_id": "1706.03762",
+        "title": "Attention Is All You Need",
+        "kind": "arxiv",
+        "url": "https://ar5iv.labs.arxiv.org/html/1706.03762",
+        "license": "arXiv 非独占许可（见论文页）",
+        "topic": "论文",
+        "tags": "论文 Transformer 注意力 深度学习",
+    },
+    {
+        "id": "arxiv-1810.04805",
+        "arxiv_id": "1810.04805",
+        "title": "BERT: Pre-training of Deep Bidirectional Transformers",
+        "kind": "arxiv",
+        "url": "https://ar5iv.labs.arxiv.org/html/1810.04805",
+        "license": "arXiv 非独占许可（见论文页）",
+        "topic": "论文",
+        "tags": "论文 预训练 语言模型 NLP",
+    },
+    {
+        "id": "arxiv-2005.14165",
+        "arxiv_id": "2005.14165",
+        "title": "Language Models are Few-Shot Learners (GPT-3)",
+        "kind": "arxiv",
+        "url": "https://ar5iv.labs.arxiv.org/html/2005.14165",
+        "license": "arXiv 非独占许可（见论文页）",
+        "topic": "论文",
+        "tags": "论文 大语言模型 少样本 缩放",
+    },
+    {
+        "id": "arxiv-1512.03385",
+        "arxiv_id": "1512.03385",
+        "title": "Deep Residual Learning for Image Recognition (ResNet)",
+        "kind": "arxiv",
+        "url": "https://ar5iv.labs.arxiv.org/html/1512.03385",
+        "license": "arXiv 非独占许可（见论文页）",
+        "topic": "论文",
+        "tags": "论文 残差网络 图像识别 深度学习",
+    },
+    {
         "id": "gutenberg-68662",
         "title": "Elements of Arithmetic",
         "kind": "gutenberg",
@@ -305,6 +453,38 @@ def clean_wikitext(text: str) -> str:
     return text.strip()
 
 
+def html_to_text(html: str) -> str:
+    """ar5iv 的 HTML → 可读正文：去脚本样式、标签换行、还原实体。"""
+    html = re.sub(r"(?is)<(script|style|nav|header|footer)[^>]*>.*?</\1>", "", html)
+    html = re.sub(r"(?i)<br\s*/?>", "\n", html)
+    html = re.sub(r"(?i)</(p|div|li|h[1-6]|tr|section|figcaption)>", "\n", html)
+    html = re.sub(r"(?i)<h([1-3])[^>]*>", r"\n## ", html)
+    html = re.sub(r"(?s)<[^>]+>", "", html)
+    html = html.replace("&nbsp;", " ").replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
+    html = re.sub(r"&#(\d+);", lambda m: chr(int(m.group(1))), html)
+    lines = [ln.rstrip() for ln in html.splitlines()]
+    text = "\n".join(ln for ln in lines if ln.strip())
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
+
+def fetch_arxiv(src: dict) -> str:
+    """论文：摘要走 arXiv API，正文走 ar5iv 的 HTML。"""
+    aid = src["arxiv_id"]
+    meta = fetch("http://export.arxiv.org/api/query?id_list=%s" % aid)
+    title = re.search(r"<entry>.*?<title>(.*?)</title>", meta, re.S)
+    summary = re.search(r"<summary>(.*?)</summary>", meta, re.S)
+    authors = re.findall(r"<name>([^<]+)</name>", meta)
+    head = ["## 摘要"]
+    if title:
+        clean_title = re.sub(r"\s+", " ", title.group(1)).strip()
+        head = ["## " + clean_title, "", "作者：" + "、".join(authors[:8]), "", "## 摘要"]
+    if summary:
+        head.append(re.sub(r"\s+", " ", summary.group(1)).strip())
+    body = html_to_text(fetch(src["url"]))
+    body = re.sub(r"^## References?.*", "", body, flags=re.S | re.M)   # 参考文献不要
+    return "\n".join(head) + "\n\n" + body
+
+
 def to_note(source: dict, body: str) -> str:
     fm = [
         "---",
@@ -352,11 +532,13 @@ def build(vault: str, data_dir: str, only: list[str] | None = None) -> dict:
             raw = fetch(src["url"])
             if src["kind"] == "gutenberg":
                 body = strip_gutenberg(raw)
+            elif src["kind"] == "arxiv":
+                body = fetch_arxiv(src)
             else:
                 body = clean_wikitext(resolve_redirect(src["url"], raw))
             if len(body) < 800:
                 raise ValueError(f"正文太短（{len(body)} 字符）")
-            folder = "books" if src["kind"] == "gutenberg" else "wiki"
+            folder = {"gutenberg": "books", "arxiv": "papers"}.get(src["kind"], "wiki")
             path = os.path.join(vault, folder, src["id"] + ".md")
             os.makedirs(os.path.dirname(path), exist_ok=True)
             open(path, "w", encoding="utf-8").write(to_note(src, body))
