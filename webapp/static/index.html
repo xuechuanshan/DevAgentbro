@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevAgentbro · 网页版</title>
+<style>
+  :root{--bg:#0f1115;--panel:#171a21;--line:#252a34;--fg:#e6e9ef;--dim:#8b93a3;--acc:#5eead4;--warn:#fbbf24;--bad:#f87171}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  a{color:var(--acc)}
+  .wrap{max-width:1120px;margin:0 auto;padding:24px 18px 48px}
+  header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+  .logo{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#5eead4,#3b82f6);display:grid;place-items:center;font-weight:800;color:#0b0f14}
+  h1{font-size:19px;margin:0;font-weight:700}
+  .sub{color:var(--dim);font-size:13px}
+  .badge{margin-left:auto;font-size:12px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
+  .badge.ok{border-color:#1f6f5f;color:var(--acc)}
+  .badge.no{border-color:#7a3a3a;color:var(--bad)}
+  .flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:18px;font-size:13px;color:var(--dim)}
+  .flow b{color:var(--fg);font-weight:600}
+  .flow .arrow{color:#3c4455}
+  .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .card h2{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin:0 0 10px;font-weight:600}
+  #log{min-height:280px;max-height:52vh;overflow:auto;display:flex;flex-direction:column;gap:12px;margin-bottom:14px}
+  .msg{padding:10px 12px;border-radius:11px;background:#12151b;border:1px solid var(--line);white-space:pre-wrap;word-break:break-word}
+  .msg.me{background:#14202a;border-color:#1d3a4a;align-self:flex-end;max-width:88%}
+  .msg.bot{max-width:96%}
+  .cite{font-size:12px;color:var(--dim);margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}
+  .cite code{color:var(--acc);background:transparent}
+  form{display:flex;gap:8px}
+  input[type=text]{flex:1;background:#0d1015;border:1px solid var(--line);border-radius:10px;padding:11px 12px;color:var(--fg);font-size:14px;outline:none}
+  input[type=text]:focus{border-color:#2b5f57}
+  button{background:var(--acc);color:#08201c;border:0;border-radius:10px;padding:11px 18px;font-weight:700;cursor:pointer}
+  button:disabled{opacity:.5;cursor:default}
+  .kv{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:6px 0;border-bottom:1px solid #1d2129}
+  .kv:last-child{border-bottom:0}
+  .kv span:last-child{color:var(--fg);font-weight:600}
+  .tools{list-style:none;padding:0;margin:0;font-size:13px}
+  .tools li{padding:7px 0;border-bottom:1px solid #1d2129;color:var(--dim)}
+  .tools code{color:var(--fg)}
+  .hint{font-size:12px;color:var(--dim);margin-top:10px;line-height:1.5}
+  .pay{border:1px solid #7a3a3a;background:#1d1414;color:#fca5a5;border-radius:12px;padding:12px 14px;font-size:13px;margin-bottom:12px;display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">D</div>
+    <div>
+      <h1>DevAgentbro 网页版</h1>
+      <div class="sub">本地模型 devagentbro · 43 篇语料 · 带出处的问答 + MCP 工具端点</div>
+    </div>
+    <div class="badge" id="badge">检查许可证…</div>
+  </header>
+
+  <div class="flow">
+    <b>用户</b><span class="arrow">→</span><b>网站</b><span class="arrow">→</span><b>服务器</b>
+    <span class="arrow">→</span><b>MCP</b><span class="arrow">→</span><b>用户</b>
+    <span style="margin-left:auto">服务器由 Tiana 托管时即云上那一段，MCP 端点同一台机器</span>
+  </div>
+
+  <div class="grid">
+    <section class="card">
+      <h2>问答</h2>
+      <div class="pay" id="pay"></div>
+      <div id="log">
+        <div class="msg bot">问点具体的：<code>sed 怎么把 foo 换成 bar</code>、<code>为什么副热带高压带干燥</code>、<code>8 位补码里 -1 为什么是 1111 1111</code>、<code>Transformer 的注意力为什么能并行</code>。每个回答都带语料出处。</div>
+      </div>
+      <form id="f">
+        <input id="q" type="text" placeholder="输入问题，回车发送" autocomplete="off">
+        <button id="send">发送</button>
+      </form>
+    </section>
+
+    <aside class="card">
+      <h2>服务状态</h2>
+      <div class="kv"><span>模型</span><span id="model">—</span></div>
+      <div class="kv"><span>笔记 / 段</span><span id="corpus">—</span></div>
+      <div class="kv"><span>字数</span><span id="chars">—</span></div>
+      <div class="kv"><span>许可证</span><span id="lic">—</span></div>
+      <h2 style="margin-top:18px">MCP 工具</h2>
+      <ul class="tools" id="tools"></ul>
+      <div class="hint" id="mcpHint">端点：<code id="mcpEp">/mcp</code>（JSON-RPC 2.0）</div>
+      <div class="hint">自测：<code>POST /mcp {"method":"tools/list"}</code></div>
+    </aside>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const log = $('#log'), pay = $('#pay');
+
+function bubble(text, cls){
+  const d = document.createElement('div');
+  d.className = 'msg ' + cls;
+  d.textContent = text;
+  log.appendChild(d);
+  log.scrollTop = log.scrollHeight;
+  return d;
+}
+
+async function status(){
+  try{
+    const r = await fetch('/api/status');
+    const j = await r.json();
+    $('#model').textContent = j.model;
+    $('#corpus').textContent = j.corpus.notes + ' / ' + j.corpus.chunks;
+    $('#chars').textContent = (j.corpus.chars/10000).toFixed(0) + ' 万';
+    const b = $('#badge');
+    if(j.license.active){
+      b.className = 'badge ok'; b.textContent = '已授权 · ' + j.license.plan + ' · 剩 ' + j.license.days_left + ' 天';
+      $('#lic').textContent = j.license.plan;
+    }else{
+      b.className = 'badge no'; b.textContent = '未授权';
+      $('#lic').textContent = '未授权';
+      pay.style.display = 'block';
+      pay.textContent = '这个版本要许可证：问答与 MCP 工具调用会返回 402。原因：' + (j.license.reason || '没有 license.key') + ' · 购买见 PRICING.md';
+    }
+    $('#mcpEp').textContent = location.origin + '/mcp';
+    $('#tools').innerHTML = (j.mcp.tools||[]).map(t => '<li><code>' + t + '</code></li>').join('');
+  }catch(e){
+    $('#badge').className='badge no'; $('#badge').textContent='服务未连上';
+  }
+}
+
+$('#f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const q = $('#q').value.trim();
+  if(!q) return;
+  $('#q').value = '';
+  bubble(q, 'me');
+  const wait = bubble('思考中…', 'bot');
+  $('#send').disabled = true;
+  try{
+    const r = await fetch('/api/chat', {method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({question:q})});
+    const j = await r.json();
+    if(!r.ok){
+      wait.textContent = '答不了：' + (j.error || r.status) + (j.buy ? '\n购买：' + j.buy : '');
+      pay.style.display='block'; pay.textContent = j.error + ' · ' + (j.detail||'');
+      return;
+    }
+    wait.textContent = j.answer;
+    if(j.citations && j.citations.length){
+      const c = document.createElement('div');
+      c.className = 'cite';
+      c.innerHTML = '出处：' + [...new Set(j.citations)].map(x => '<code>' + x + '</code>').join(' · ') + ' · ' + j.seconds + 's';
+      wait.appendChild(c);
+    }
+  }catch(err){
+    wait.textContent = '请求失败：' + err.message;
+  }finally{
+    $('#send').disabled = false;
+    log.scrollTop = log.scrollHeight;
+  }
+});
+
+status();
+</script>
+</body>
+</html>
