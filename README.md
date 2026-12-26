@@ -6,6 +6,18 @@
 - 内脏是 `devagentbro`：底子 `qwen2.5:7b`，语料 43 篇 / 8208 段 / 705 万字（编程命令、算数、二进制、地理、论文五科），蒸馏样本 131 条。
 - **要许可证才能跑**：价格与购买方式见 [PRICING.md](PRICING.md)（个人版 ¥99/年，团队版 ¥399/年）。
 
+## 下载
+
+```bash
+# 方式一：git clone（推荐，能跟随更新）
+git clone https://github.com/xuechuanshan/DevAgentbro.git
+cd DevAgentbro
+
+# 方式二：GitHub 仓库主页 → Code → Download ZIP，解压即可
+```
+
+两种方式任选：`git clone` 以后 `git pull` 一键更新；不想装 git 就直接下 ZIP 解压。仓库里已带一个成品知识库 `vault/`（技能 / 书 / 百科 / 论文）和摄取工具 `ingest.py`，下下来即可用。
+
 ## 付费闸门
 
 | 命令 | 是否要许可证 |
@@ -59,6 +71,51 @@ python bro_cli.py ask "为什么副热带高压带干燥"
 ```
 
 自己的库也能喂：`python bro_cli.py --vault "D:\Notes" index`，再 `teach`、再 `model`。
+
+## 怎么喂数据（ingest.py）
+
+把书 / 文档 / 技能说明喂进 `vault/`，自动完成 解析 → 切段 → 去重 → 入库 → 更新来源，可选重建索引。
+
+```bash
+python ingest.py <文件或目录> [选项]
+```
+
+| 选项 | 说明 |
+|---|---|
+| `--category books\|wiki\|papers\|skills` | 入库分类，不填按路径猜 |
+| `--topic 主题` | 主题，如「编程命令」 |
+| `--source 来源` | 来源，如书名或 URL |
+| `--license 许可` | 许可，如 Public domain / CC BY-SA 4.0 / MIT |
+| `--tags "a b c"` | 标签，空格分隔 |
+| `--index` | 入库后重建 BM25 索引 |
+| `--dry-run` | 只统计不写盘 |
+| `--skills-only` | 只收 SKILL.md，跳过 references/fonts 等辅助文件 |
+
+### 示例
+
+```bash
+# 喂一本书
+python ingest.py ~/Downloads/某本书.txt --category books --topic 编程 --source "书名" --license "CC0" --index
+
+# 喂一个百科词条
+python ingest.py ./某词条.md --category wiki --topic 地理 --license "CC BY-SA 4.0" --index
+
+# 喂一篇论文
+python ingest.py ./paper.txt --category papers --topic 注意力 --source "arXiv:1706.03762" --license "arXiv 非独占" --index
+
+# 喂一个技能仓库（只收 SKILL.md）
+python ingest.py ./某技能仓库 --skills-only --category skills --source "仓库 URL" --license "MIT" --index
+```
+
+### 去重规则（重复不加）
+
+- 按段落规范化文本的 sha1 去重；
+- `vault/` 里已存在的段落直接跳过，不重复写入；
+- 跑完打印「总段数 · 新增 · 跳过重复」统计。
+
+### 喂数据边界
+
+只喂许可明确的内容：MIT / Apache-2.0 / CC / 公有领域 / arXiv 非独占；平台专有、无许可内容不要喂进开源仓库。
 
 ## 快速开始（跑智能体）
 
