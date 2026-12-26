@@ -12125,5 +12125,887 @@
     "license": "MIT",
     "topic": "",
     "tags": ""
+  },
+  {
+    "id": "context-engineering",
+    "title": "context-engineering",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "doubt-driven-development",
+    "title": "doubt-driven-development",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "source-driven-development",
+    "title": "source-driven-development",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "using-agent-skills",
+    "title": "using-agent-skills",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ci-cd-and-automation",
+    "title": "ci-cd-and-automation",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "accessibility-engineering",
+    "title": "accessibility-engineering",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "security-and-hardening",
+    "title": "security-and-hardening",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "incremental-implementation",
+    "title": "incremental-implementation",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "code-simplification",
+    "title": "code-simplification",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "shipping-and-launch",
+    "title": "shipping-and-launch",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "documentation-and-adrs",
+    "title": "documentation-and-adrs",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "git-workflow-and-versioning",
+    "title": "git-workflow-and-versioning",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "planning-and-task-breakdown",
+    "title": "planning-and-task-breakdown",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "deprecation-and-migration",
+    "title": "deprecation-and-migration",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "idea-refine",
+    "title": "idea-refine",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "spec-driven-development",
+    "title": "spec-driven-development",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "constraint-driven-development",
+    "title": "constraint-driven-development",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "observability-and-instrumentation",
+    "title": "observability-and-instrumentation",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "performance-optimization",
+    "title": "performance-optimization",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "browser-testing-with-devtools",
+    "title": "browser-testing-with-devtools",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "frontend-ui-engineering",
+    "title": "frontend-ui-engineering",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "debugging-and-error-recovery",
+    "title": "debugging-and-error-recovery",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "code-review-and-quality",
+    "title": "code-review-and-quality",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "interview-me",
+    "title": "interview-me",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "api-and-interface-design",
+    "title": "api-and-interface-design",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agents-md",
+    "title": "agents-md",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "pr-link-issue",
+    "title": "pr-link-issue",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "security-review",
+    "title": "security-review",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "review-loop",
+    "title": "review-loop",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "seer-pointer",
+    "title": "seer-pointer",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "claude-settings-audit",
+    "title": "claude-settings-audit",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "blog-writing-guide",
+    "title": "blog-writing-guide",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "skill-scanner",
+    "title": "skill-scanner",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "sred-project-organizer",
+    "title": "sred-project-organizer",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "iterate-pr",
+    "title": "iterate-pr",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "presentation-creator",
+    "title": "presentation-creator",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "find-bugs",
+    "title": "find-bugs",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "code-simplifier",
+    "title": "code-simplifier",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "django-access-review",
+    "title": "django-access-review",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "prompt-optimizer",
+    "title": "prompt-optimizer",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "browse-local-sentry",
+    "title": "browse-local-sentry",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "document-api-endpoint",
+    "title": "document-api-endpoint",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "secret-serialization",
+    "title": "secret-serialization",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "pr-screenshots",
+    "title": "pr-screenshots",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "django-perf-review",
+    "title": "django-perf-review",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "code-review",
+    "title": "code-review",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "sred-work-summary",
+    "title": "sred-work-summary",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "triage-frontend-issues",
+    "title": "triage-frontend-issues",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "security-model",
+    "title": "security-model",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "typing-exclusion-worker",
+    "title": "typing-exclusion-worker",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gha-security-review",
+    "title": "gha-security-review",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gh-review-requests",
+    "title": "gh-review-requests",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "pr-writer",
+    "title": "pr-writer",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "skill-writer",
+    "title": "skill-writer",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "create-branch",
+    "title": "create-branch",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "commit",
+    "title": "commit",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "vercel-composition-patterns",
+    "title": "vercel-composition-patterns",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "vercel-react-native-skills",
+    "title": "vercel-react-native-skills",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "vercel-optimize",
+    "title": "vercel-optimize",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "writing-guidelines",
+    "title": "writing-guidelines",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "vercel-cli-with-tokens",
+    "title": "vercel-cli-with-tokens",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "vercel-react-view-transitions",
+    "title": "vercel-react-view-transitions",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "web-design-guidelines",
+    "title": "web-design-guidelines",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "vercel-react-best-practices",
+    "title": "vercel-react-best-practices",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "deploy-to-vercel",
+    "title": "deploy-to-vercel",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "skill-installer",
+    "title": "skill-installer",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "speech",
+    "title": "speech",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloudflare-deploy",
+    "title": "cloudflare-deploy",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "vercel-deploy",
+    "title": "vercel-deploy",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "notion-research-documentation",
+    "title": "notion-research-documentation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "define-goal",
+    "title": "define-goal",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "openai-docs",
+    "title": "openai-docs",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gh-address-comments",
+    "title": "gh-address-comments",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "winui-app",
+    "title": "winui-app",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "playwright-interactive",
+    "title": "playwright-interactive",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "notion-spec-to-implementation",
+    "title": "notion-spec-to-implementation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "transcribe",
+    "title": "transcribe",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "render-deploy",
+    "title": "render-deploy",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "security-ownership-map",
+    "title": "security-ownership-map",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "plugin-creator",
+    "title": "plugin-creator",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "linear",
+    "title": "linear",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "yeet",
+    "title": "yeet",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "screenshot",
+    "title": "screenshot",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "imagegen",
+    "title": "imagegen",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "security-threat-model",
+    "title": "security-threat-model",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "playwright",
+    "title": "playwright",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "hatch-pet",
+    "title": "hatch-pet",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "chatgpt-apps",
+    "title": "chatgpt-apps",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "sentry",
+    "title": "sentry",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gh-fix-ci",
+    "title": "gh-fix-ci",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "jupyter-notebook",
+    "title": "jupyter-notebook",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "notion-knowledge-capture",
+    "title": "notion-knowledge-capture",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "migrate-to-codex",
+    "title": "migrate-to-codex",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "aspnet-core",
+    "title": "aspnet-core",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "security-best-practices",
+    "title": "security-best-practices",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "notion-meeting-intelligence",
+    "title": "notion-meeting-intelligence",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cli-creator",
+    "title": "cli-creator",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "netlify-deploy",
+    "title": "netlify-deploy",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0 / MIT",
+    "topic": "",
+    "tags": ""
   }
 ]
