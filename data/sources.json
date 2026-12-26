@@ -9227,5 +9227,2903 @@
     "license": "Apache-2.0",
     "topic": "",
     "tags": ""
+  },
+  {
+    "id": "minimax-xlsx",
+    "title": "minimax-xlsx",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "buddy-sings",
+    "title": "buddy-sings",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "minimax-music-playlist",
+    "title": "minimax-music-playlist",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "fullstack-dev",
+    "title": "fullstack-dev",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ios-application-dev",
+    "title": "ios-application-dev",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "minimax-multimodal-toolkit",
+    "title": "minimax-multimodal-toolkit",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "minimax-music-gen",
+    "title": "minimax-music-gen",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "android-native-dev",
+    "title": "android-native-dev",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gif-sticker-maker",
+    "title": "gif-sticker-maker",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "shader-dev",
+    "title": "shader-dev",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "flutter-dev",
+    "title": "flutter-dev",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "minimax-docx",
+    "title": "minimax-docx",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "pptx-generator",
+    "title": "pptx-generator",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "react-native-dev",
+    "title": "react-native-dev",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "minimax-pdf",
+    "title": "minimax-pdf",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "vision-analysis",
+    "title": "vision-analysis",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "frontend-dev",
+    "title": "frontend-dev",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ppt-orchestra-skill",
+    "title": "ppt-orchestra-skill",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "design-style-skill",
+    "title": "design-style-skill",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ppt-editing-skill",
+    "title": "ppt-editing-skill",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "color-font-skill",
+    "title": "color-font-skill",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "slide-making-skill",
+    "title": "slide-making-skill",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "pr-review",
+    "title": "pr-review",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "data-manager-api-troubleshooting",
+    "title": "data-manager-api-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-ads-api-quickstart",
+    "title": "google-ads-api-quickstart",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "data-manager-api-audience-ingestion",
+    "title": "data-manager-api-audience-ingestion",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-mobile-ads-android-migrate-to-next-gen",
+    "title": "google-mobile-ads-android-migrate-to-next-gen",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-ads-api-mcp-setup",
+    "title": "google-ads-api-mcp-setup",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ima-dai-sdk",
+    "title": "ima-dai-sdk",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-mobile-ads-get-started",
+    "title": "google-mobile-ads-get-started",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-mobile-ads-interstitial",
+    "title": "google-mobile-ads-interstitial",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "data-manager-api-setup",
+    "title": "data-manager-api-setup",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-ads-api-account-diagnostics",
+    "title": "google-ads-api-account-diagnostics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-mobile-ads-validate",
+    "title": "google-mobile-ads-validate",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ima-sdk-client-side",
+    "title": "ima-sdk-client-side",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-publisher-tag-migrate-to-setconfig",
+    "title": "google-publisher-tag-migrate-to-setconfig",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-ads-ios-app-promotion-developer",
+    "title": "google-ads-ios-app-promotion-developer",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-mobile-ads-rewarded",
+    "title": "google-mobile-ads-rewarded",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-mobile-ads-banner",
+    "title": "google-mobile-ads-banner",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "data-manager-api-event-ingestion",
+    "title": "data-manager-api-event-ingestion",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "litert-google-tensor",
+    "title": "litert-google-tensor",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-analytics-data-api-basics",
+    "title": "google-analytics-data-api-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-analytics-admin-api-basics",
+    "title": "google-analytics-admin-api-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "dpop-adoption",
+    "title": "dpop-adoption",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "sign-in-with-google-web",
+    "title": "sign-in-with-google-web",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "detection-engineering-coverage-evaluation",
+    "title": "detection-engineering-coverage-evaluation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "developing-genkit-python",
+    "title": "developing-genkit-python",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "earth-engine-basics",
+    "title": "earth-engine-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "api-gateway-openapi-spec-authoring",
+    "title": "api-gateway-openapi-spec-authoring",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "mldiagnostics-run-analysis",
+    "title": "mldiagnostics-run-analysis",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "developing-genkit-dart",
+    "title": "developing-genkit-dart",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "application-integration-authoring",
+    "title": "application-integration-authoring",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-operator-setup",
+    "title": "cloud-operator-setup",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "api-gateway-mcp-server",
+    "title": "api-gateway-mcp-server",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "secops-detection-engineering",
+    "title": "secops-detection-engineering",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-alert-configuration",
+    "title": "gke-alert-configuration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "spanner-basics",
+    "title": "spanner-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-waf-reliability",
+    "title": "google-cloud-waf-reliability",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-waf-sustainability",
+    "title": "google-cloud-waf-sustainability",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-trace-querying",
+    "title": "cloud-trace-querying",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-rag-enterprise-search-gke-sqldb",
+    "title": "google-cloud-solution-rag-enterprise-search-gke-sqldb",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "managed-airflow-migrations",
+    "title": "managed-airflow-migrations",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-batch-hpc",
+    "title": "gke-batch-hpc",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "iam-helper-for-code-aware-access",
+    "title": "iam-helper-for-code-aware-access",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-architecture",
+    "title": "agent-platform-architecture",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gemini-api",
+    "title": "gemini-api",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-capacity-triage",
+    "title": "gke-capacity-triage",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-manifest-generation",
+    "title": "gke-manifest-generation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gemini-agents-api",
+    "title": "gemini-agents-api",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "apigee-agent-gateway-governance",
+    "title": "apigee-agent-gateway-governance",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-ai-troubleshooting-tpu-dynamic-slices-monitoring",
+    "title": "gke-ai-troubleshooting-tpu-dynamic-slices-monitoring",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-operator-admin-setup",
+    "title": "cloud-operator-admin-setup",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-monitoring-alert-configuration",
+    "title": "cloud-monitoring-alert-configuration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": "cloud-monitoring, alerting, terraform, promql, observability"
+  },
+  {
+    "id": "agent-platform-model-registry",
+    "title": "agent-platform-model-registry",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-build-deploy-agents",
+    "title": "google-cloud-solution-build-deploy-agents",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-monitoring-metric-selection",
+    "title": "cloud-monitoring-metric-selection",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-scc-query",
+    "title": "google-cloud-scc-query",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "api-gateway-troubleshooting",
+    "title": "api-gateway-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "datalineage-bigquery-asset-impact-analysis",
+    "title": "datalineage-bigquery-asset-impact-analysis",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-ai-troubleshooting-tpu-reservation-stockout",
+    "title": "gke-ai-troubleshooting-tpu-reservation-stockout",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-logging-query-generation",
+    "title": "cloud-logging-query-generation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "managed-airflow-dag-troubleshooting",
+    "title": "managed-airflow-dag-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-cluster-creation",
+    "title": "gke-cluster-creation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-monitoring-promql-query",
+    "title": "cloud-monitoring-promql-query",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-agentic-analytics-spark-knowledge-catalog",
+    "title": "google-cloud-solution-agentic-analytics-spark-knowledge-catalog",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "iam-helper-for-troubleshooting",
+    "title": "iam-helper-for-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "compute-mig-healthcheck-troubleshooting",
+    "title": "compute-mig-healthcheck-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-architecture",
+    "title": "google-cloud-solution-architecture",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-run-basics",
+    "title": "cloud-run-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-ai-troubleshooting-tpu-vbar-oom",
+    "title": "gke-ai-troubleshooting-tpu-vbar-oom",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-cost-optimization",
+    "title": "gke-cost-optimization",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-optimization",
+    "title": "bigquery-optimization",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "developing-genkit-go",
+    "title": "developing-genkit-go",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-endpoint-management",
+    "title": "agent-platform-endpoint-management",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-ai-troubleshooting-tpu-slice-mig-stuck-updating",
+    "title": "gke-ai-troubleshooting-tpu-slice-mig-stuck-updating",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "compute-future-reservations",
+    "title": "compute-future-reservations",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "assuredworkloads-frameworks-navigator",
+    "title": "assuredworkloads-frameworks-navigator",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-networking-observability",
+    "title": "google-cloud-networking-observability",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "developer-device-platform-basics",
+    "title": "developer-device-platform-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-ai-troubleshooting-handle-disruption-gpu-tpu",
+    "title": "gke-ai-troubleshooting-handle-disruption-gpu-tpu",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-node-notready",
+    "title": "gke-node-notready",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-monitoring-list-time-series-request",
+    "title": "cloud-monitoring-list-time-series-request",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-migration-validator",
+    "title": "bigquery-migration-validator",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "mldiagnostics-mlrun-discovery",
+    "title": "mldiagnostics-mlrun-discovery",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-inference",
+    "title": "agent-platform-inference",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "spanner-relational-to-graph",
+    "title": "spanner-relational-to-graph",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-skill-registry",
+    "title": "agent-platform-skill-registry",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-graph-ml",
+    "title": "google-cloud-solution-graph-ml",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-platform-security",
+    "title": "gke-platform-security",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "compute-on-demand-reservations",
+    "title": "compute-on-demand-reservations",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-storage",
+    "title": "gke-storage",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-storage-diagnostic",
+    "title": "google-cloud-storage-diagnostic",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": "gcs, storage, troubleshooting, diagnostic, iam, 403, permissions"
+  },
+  {
+    "id": "gke-ai-troubleshooting-jobset-interruption",
+    "title": "gke-ai-troubleshooting-jobset-interruption",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "integration-connectors-troubleshooting",
+    "title": "integration-connectors-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-search",
+    "title": "bigquery-search",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-cluster-autoscaler",
+    "title": "gke-cluster-autoscaler",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-logging-finops",
+    "title": "cloud-logging-finops",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-basics",
+    "title": "gke-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-recipe-foundation-builder",
+    "title": "google-cloud-recipe-foundation-builder",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-eval-flywheel",
+    "title": "agent-platform-eval-flywheel",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-upgrades",
+    "title": "gke-upgrades",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigtable-basics",
+    "title": "bigtable-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-bigframes",
+    "title": "bigquery-bigframes",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-custom-golden-image-discovery",
+    "title": "gke-custom-golden-image-discovery",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-event-driven-decoupling",
+    "title": "google-cloud-solution-event-driven-decoupling",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "iam-helper-for-policy-management",
+    "title": "iam-helper-for-policy-management",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-workload-scaling",
+    "title": "gke-workload-scaling",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-statefulset-without-probes",
+    "title": "gke-statefulset-without-probes",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-agent-registry",
+    "title": "agent-platform-agent-registry",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-ai-troubleshooting-tpu-partition-overlap",
+    "title": "gke-ai-troubleshooting-tpu-partition-overlap",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-cost-analysis",
+    "title": "gke-cost-analysis",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-logging-configuration-basics",
+    "title": "cloud-logging-configuration-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-networking",
+    "title": "gke-networking",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-service-networking",
+    "title": "gke-service-networking",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "application-integration-troubleshooting",
+    "title": "application-integration-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-logging-cross-project-configuration",
+    "title": "cloud-logging-cross-project-configuration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "integration-connectors-network-troubleshooting",
+    "title": "integration-connectors-network-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-filestore-autoscale",
+    "title": "google-cloud-filestore-autoscale",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-storage-bucket-architect",
+    "title": "google-cloud-storage-bucket-architect",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": "gcs, storage, architect, bucket-creation"
+  },
+  {
+    "id": "iam-helper-for-privileged-access-management",
+    "title": "iam-helper-for-privileged-access-management",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "application-design-center-design-deploy",
+    "title": "application-design-center-design-deploy",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-storage-troubleshooting",
+    "title": "gke-storage-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cicd-deploy",
+    "title": "google-cicd-deploy",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-monitoring-chart-generation",
+    "title": "cloud-monitoring-chart-generation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-recipe-auth",
+    "title": "google-cloud-recipe-auth",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-app-onboarding",
+    "title": "gke-app-onboarding",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cicd-pipeline-design",
+    "title": "google-cicd-pipeline-design",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "compute-mig-autoscaling-troubleshooting",
+    "title": "compute-mig-autoscaling-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-operator-share-context",
+    "title": "cloud-operator-share-context",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-backup-dr",
+    "title": "gke-backup-dr",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "compute-vm-creation",
+    "title": "compute-vm-creation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "assuredworkloads-violation-assessor",
+    "title": "assuredworkloads-violation-assessor",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-reliability",
+    "title": "gke-reliability",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-agentic-ai-data-science-workflow",
+    "title": "google-cloud-solution-agentic-ai-data-science-workflow",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-ai-ml",
+    "title": "bigquery-ai-ml",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "compute-host-events-troubleshooting",
+    "title": "compute-host-events-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-migration-metadata-extractor",
+    "title": "bigquery-migration-metadata-extractor",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-scc-remediation",
+    "title": "google-cloud-scc-remediation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-ai-troubleshooting-tpu-vm-repair-stuck",
+    "title": "gke-ai-troubleshooting-tpu-vm-repair-stuck",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-migration-data-exporter",
+    "title": "bigquery-migration-data-exporter",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-waf-operational-excellence",
+    "title": "google-cloud-waf-operational-excellence",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-waf-cost-optimization",
+    "title": "google-cloud-waf-cost-optimization",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "iam-helper-for-policy-simulator",
+    "title": "iam-helper-for-policy-simulator",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "secops-cases",
+    "title": "secops-cases",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-ai-troubleshooting-tpu-mxla-hang",
+    "title": "gke-ai-troubleshooting-tpu-mxla-hang",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "compute-resource-availability-troubleshooting",
+    "title": "compute-resource-availability-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "iap-agent-platform-troubleshooting",
+    "title": "iap-agent-platform-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "mldiagnostics-byo-profile",
+    "title": "mldiagnostics-byo-profile",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-release-radar",
+    "title": "google-cloud-release-radar",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-waf-security",
+    "title": "google-cloud-waf-security",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "mldiagnostics-profile-capture",
+    "title": "mldiagnostics-profile-capture",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-monitoring-notification-channels-configuration",
+    "title": "cloud-monitoring-notification-channels-configuration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "mldiagnostics-infra-setup",
+    "title": "mldiagnostics-infra-setup",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "developing-genkit-js",
+    "title": "developing-genkit-js",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-guided-gke-ai-migration",
+    "title": "google-cloud-solution-guided-gke-ai-migration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "compute-log-troubleshooting",
+    "title": "compute-log-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "secops-logging-best-practices",
+    "title": "secops-logging-best-practices",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-filestore-log-troubleshooting",
+    "title": "google-cloud-filestore-log-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "assuredworkloads-environment-assessor",
+    "title": "assuredworkloads-environment-assessor",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "artifact-registry-troubleshooting",
+    "title": "artifact-registry-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "graph-flow-gnn",
+    "title": "graph-flow-gnn",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "managed-airflow-recommendations",
+    "title": "managed-airflow-recommendations",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-multitenancy",
+    "title": "gke-multitenancy",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-monitoring-metric-anomaly",
+    "title": "cloud-monitoring-metric-anomaly",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "secops-investigate",
+    "title": "secops-investigate",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gemini-live-api",
+    "title": "gemini-live-api",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-tuning-management",
+    "title": "agent-platform-tuning-management",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-operator",
+    "title": "cloud-operator",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-basics",
+    "title": "bigquery-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "dbt-sf-to-bq-translator",
+    "title": "dbt-sf-to-bq-translator",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-troubleshooting",
+    "title": "bigquery-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-global-frontend-configuration",
+    "title": "google-cloud-global-frontend-configuration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-databases-onboarding",
+    "title": "cloud-databases-onboarding",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-armor-crs-rule-upgrader",
+    "title": "cloud-armor-crs-rule-upgrader",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-prompt-management",
+    "title": "agent-platform-prompt-management",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-golden-path",
+    "title": "gke-golden-path",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "secops-triage",
+    "title": "secops-triage",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "spanner-graph-schema-best-practices",
+    "title": "spanner-graph-schema-best-practices",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-workload-scaling-troubleshooting",
+    "title": "gke-workload-scaling-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-access-audit",
+    "title": "agent-platform-access-audit",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-workload-troubleshooting",
+    "title": "gke-workload-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-ai-troubleshooting-tpu-metrics-monitoring",
+    "title": "gke-ai-troubleshooting-tpu-metrics-monitoring",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cicd-release-orchestration",
+    "title": "google-cicd-release-orchestration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-troubleshooting",
+    "title": "agent-platform-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-compute-classes",
+    "title": "gke-compute-classes",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-agentic-ai-borderless-data-lakehouse",
+    "title": "google-cloud-solution-agentic-ai-borderless-data-lakehouse",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-network-insights",
+    "title": "cloud-network-insights",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-alert-configuration",
+    "title": "agent-platform-alert-configuration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gcloud",
+    "title": "gcloud",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cicd-terraform",
+    "title": "google-cicd-terraform",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-migration-sql-translator",
+    "title": "bigquery-migration-sql-translator",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "cloud-sql-basics",
+    "title": "cloud-sql-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "compute-spot-capacity-advice",
+    "title": "compute-spot-capacity-advice",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "secops-siem-data-architecture",
+    "title": "secops-siem-data-architecture",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-agents-cli-onboarding",
+    "title": "google-agents-cli-onboarding",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-inference",
+    "title": "gke-inference",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "assuredworkloads-violation-remediation",
+    "title": "assuredworkloads-violation-remediation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-filestore-nfs-browser",
+    "title": "google-cloud-filestore-nfs-browser",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-migration-data-loader",
+    "title": "bigquery-migration-data-loader",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-workload-identity",
+    "title": "gke-workload-identity",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-migrate-from-ai-studio",
+    "title": "agent-platform-migrate-from-ai-studio",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "developer-device-platform-device-streaming",
+    "title": "developer-device-platform-device-streaming",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "pathways-workload",
+    "title": "pathways-workload",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-workload-security",
+    "title": "gke-workload-security",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-slo-alert-configuration",
+    "title": "google-cloud-slo-alert-configuration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "assuredworkloads-frameworks-author",
+    "title": "assuredworkloads-frameworks-author",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-storage-fuse",
+    "title": "google-cloud-storage-fuse",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": "gcs, gcsfuse, fuse, mount, file-system"
+  },
+  {
+    "id": "cloud-run-alert-configuration",
+    "title": "cloud-run-alert-configuration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-unprotected-statefulset",
+    "title": "gke-unprotected-statefulset",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-ai-troubleshooting-tpu-performance-degradation",
+    "title": "gke-ai-troubleshooting-tpu-performance-degradation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "managed-airflow-dag-authoring",
+    "title": "managed-airflow-dag-authoring",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "secops-hunt",
+    "title": "secops-hunt",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-tuning",
+    "title": "agent-platform-tuning",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-deploy",
+    "title": "agent-platform-deploy",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-hybrid-search-alloydb",
+    "title": "google-cloud-solution-hybrid-search-alloydb",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-multi-agent-security",
+    "title": "google-cloud-solution-multi-agent-security",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "spanner-graph-query-tuning",
+    "title": "spanner-graph-query-tuning",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-productionize",
+    "title": "gke-productionize",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "datalineage-summary",
+    "title": "datalineage-summary",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-agentic-ai-bidirectional-streaming",
+    "title": "google-cloud-solution-agentic-ai-bidirectional-streaming",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "api-gateway-backend-security-and-rate-limiting",
+    "title": "api-gateway-backend-security-and-rate-limiting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-observability",
+    "title": "gke-observability",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-observability",
+    "title": "bigquery-observability",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-ai-troubleshooting-node-unresponsive-timeout",
+    "title": "gke-ai-troubleshooting-node-unresponsive-timeout",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-rag-engine-management",
+    "title": "agent-platform-rag-engine-management",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-n-tier-serverless-web-app",
+    "title": "google-cloud-solution-n-tier-serverless-web-app",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-solution-telco-dtwin-readiness",
+    "title": "google-cloud-solution-telco-dtwin-readiness",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "alloydb-basics",
+    "title": "alloydb-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-waf-performance-optimization",
+    "title": "google-cloud-waf-performance-optimization",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bigquery-udfs",
+    "title": "bigquery-udfs",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-filestore-auditing",
+    "title": "google-cloud-filestore-auditing",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gke-kueue-troubleshooting",
+    "title": "gke-kueue-troubleshooting",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-storage-basics",
+    "title": "google-cloud-storage-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": "gcs, storage, cloud-storage, buckets, objects"
+  },
+  {
+    "id": "cloud-build-basics",
+    "title": "cloud-build-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "servicehealth-incident-correlation",
+    "title": "servicehealth-incident-correlation",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "application-integration-basics",
+    "title": "application-integration-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "google-cloud-recipe-onboarding",
+    "title": "google-cloud-recipe-onboarding",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "assured-workloads-basics",
+    "title": "assured-workloads-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "developer-device-platform-device-run",
+    "title": "developer-device-platform-device-run",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "firebase-basics",
+    "title": "firebase-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agent-platform-autorater-customization",
+    "title": "agent-platform-autorater-customization",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gemini-interactions-api",
+    "title": "gemini-interactions-api",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "workload-manager-basics",
+    "title": "workload-manager-basics",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "gerrit-code-review",
+    "title": "gerrit-code-review",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "retrieving-developer-knowledge",
+    "title": "retrieving-developer-knowledge",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "finding-google-skills",
+    "title": "finding-google-skills",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "migrate-to-rust",
+    "title": "migrate-to-rust",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "camerax",
+    "title": "camerax",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "agp-9-upgrade",
+    "title": "agp-9-upgrade",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ios-to-android",
+    "title": "ios-to-android",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "engage-sdk-integration",
+    "title": "engage-sdk-integration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "play-billing-library-version-upgrade",
+    "title": "play-billing-library-version-upgrade",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "play-policy-insights",
+    "title": "play-policy-insights",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "glance-canonical-layouts",
+    "title": "glance-canonical-layouts",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "edge-to-edge",
+    "title": "edge-to-edge",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "glance-appwidget-updates-and-memory",
+    "title": "glance-appwidget-updates-and-memory",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "android-profiler",
+    "title": "android-profiler",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "android-for-cars-parked-apps",
+    "title": "android-for-cars-parked-apps",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "android-jni-security",
+    "title": "android-jni-security",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "android-intent-security",
+    "title": "android-intent-security",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "android-permissions-security",
+    "title": "android-permissions-security",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "compose-m2-to-m3-migration",
+    "title": "compose-m2-to-m3-migration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "migrate-xml-views-to-jetpack-compose",
+    "title": "migrate-xml-views-to-jetpack-compose",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "jetpack-compose-performance",
+    "title": "jetpack-compose-performance",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "adaptive",
+    "title": "adaptive",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ink-custom-brush-builder",
+    "title": "ink-custom-brush-builder",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ink-app-builder",
+    "title": "ink-app-builder",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ml-kit-genai-embedding",
+    "title": "ml-kit-genai-embedding",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "appfunctions",
+    "title": "appfunctions",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "mlkit-agent-api",
+    "title": "mlkit-agent-api",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ml-kit-genai-decision",
+    "title": "ml-kit-genai-decision",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "ml-kit-genai-prompt-api",
+    "title": "ml-kit-genai-prompt-api",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "litert-lm",
+    "title": "litert-lm",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "litert-runtime",
+    "title": "litert-runtime",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "leanback-to-compose-tv-migration",
+    "title": "leanback-to-compose-tv-migration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "restore-credentials",
+    "title": "restore-credentials",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "phone-number-verification",
+    "title": "phone-number-verification",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "credential-issuer",
+    "title": "credential-issuer",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "credential-holder",
+    "title": "credential-holder",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "credential-verifier",
+    "title": "credential-verifier",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "verified-email",
+    "title": "verified-email",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "display-glasses-with-jetpack-compose-glimmer",
+    "title": "display-glasses-with-jetpack-compose-glimmer",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "projected-hardware",
+    "title": "projected-hardware",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "testing-setup",
+    "title": "testing-setup",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "navigation-event",
+    "title": "navigation-event",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "navigation-3",
+    "title": "navigation-3",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "r8-analyzer",
+    "title": "r8-analyzer",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "anr-audit-and-fix",
+    "title": "anr-audit-and-fix",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "bitmap-memory-analyzer",
+    "title": "bitmap-memory-analyzer",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "wear-widgets",
+    "title": "wear-widgets",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "wear-compose-m3",
+    "title": "wear-compose-m3",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "android-cli",
+    "title": "android-cli",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "media3-cast-integration",
+    "title": "media3-cast-integration",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache-2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "contributing",
+    "title": "CONTRIBUTING",
+    "kind": "wiki",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "readme-fa-ir",
+    "title": "README-fa-ir",
+    "kind": "wiki",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "readme-ja",
+    "title": "README-ja",
+    "kind": "wiki",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "readme-ko",
+    "title": "README-ko",
+    "kind": "wiki",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "readme-pt_br",
+    "title": "README-pt_BR",
+    "kind": "wiki",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "readme-th",
+    "title": "README-th",
+    "kind": "wiki",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "readme-zh",
+    "title": "README-zh",
+    "kind": "wiki",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "readme-zh_tw",
+    "title": "README-zh_TW",
+    "kind": "wiki",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "readme",
+    "title": "README",
+    "kind": "wiki",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
   }
 ]
