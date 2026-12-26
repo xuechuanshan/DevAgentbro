@@ -389,5 +389,338 @@
     "license": "CC BY-SA 4.0 (Wikipedia)",
     "topic": "编程命令",
     "tags": "管道 重定向 shell 编程"
+  },
+  {
+    "id": "teacher-distill",
+    "title": "teacher-distill",
+    "kind": "skills",
+    "url": "",
+    "license": "",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "release-check",
+    "title": "release-check",
+    "kind": "skills",
+    "url": "",
+    "license": "",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "english-video",
+    "title": "english-video",
+    "kind": "skills",
+    "url": "",
+    "license": "",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "mcp-builder",
+    "title": "mcp-builder",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "docx",
+    "title": "docx",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "pdf",
+    "title": "pdf",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "slack-gif-creator",
+    "title": "slack-gif-creator",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "doc-coauthoring",
+    "title": "doc-coauthoring",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "algorithmic-art",
+    "title": "algorithmic-art",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "web-artifacts-builder",
+    "title": "web-artifacts-builder",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "theme-factory",
+    "title": "theme-factory",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "webapp-testing",
+    "title": "webapp-testing",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "discernment-nudge",
+    "title": "discernment-nudge",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "academy-guide",
+    "title": "academy-guide",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "brand-guidelines",
+    "title": "brand-guidelines",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "skill-creator",
+    "title": "skill-creator",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "xlsx",
+    "title": "xlsx",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "frontend-design",
+    "title": "frontend-design",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "pptx",
+    "title": "pptx",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "claude-api",
+    "title": "claude-api",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "internal-comms",
+    "title": "internal-comms",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "canvas-design",
+    "title": "canvas-design",
+    "kind": "skills",
+    "url": "",
+    "license": "Apache 2.0",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "finishing-a-development-branch",
+    "title": "finishing-a-development-branch",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "brainstorming",
+    "title": "brainstorming",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "writing-plans",
+    "title": "writing-plans",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "requesting-code-review",
+    "title": "requesting-code-review",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "executing-plans",
+    "title": "executing-plans",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "using-superpowers",
+    "title": "using-superpowers",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "systematic-debugging",
+    "title": "systematic-debugging",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "writing-skills",
+    "title": "writing-skills",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "using-git-worktrees",
+    "title": "using-git-worktrees",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "diagnosing-superpowers",
+    "title": "diagnosing-superpowers",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "dispatching-parallel-agents",
+    "title": "dispatching-parallel-agents",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "subagent-driven-development",
+    "title": "subagent-driven-development",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "verification-before-completion",
+    "title": "verification-before-completion",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "receiving-code-review",
+    "title": "receiving-code-review",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
+  },
+  {
+    "id": "test-driven-development",
+    "title": "test-driven-development",
+    "kind": "skills",
+    "url": "",
+    "license": "MIT",
+    "topic": "",
+    "tags": ""
   }
 ]
